@@ -4,8 +4,6 @@ I build AI agents that are safe to trust with real actions. Each agent gets a na
 
 I build mostly with Claude Code. Every project here has a `CLAUDE.md` with the rules it works under. Software engineering bootcamp grad (2022).
 
-Looking for AI engineering roles in agent evals, AI solutions, and automation.
-
 **Pinned projects**
 
 - **[approval-desk](https://github.com/keanii2022/approval-desk)**: a refund helper for a made-up shop. The AI reads the customer's email and fills in a form, then 14 rules in code decide if it gets paid, blocked or sent to a person. Built with Next.js, TypeScript and SQLite. I had other AIs try to trick it into wrong refunds, then added rules for the holes they found. [Try it live](https://approval-desk-g3lz.onrender.com).
